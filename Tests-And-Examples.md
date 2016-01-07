@@ -46,4 +46,4 @@ See the my_cryptoauth/scripts/TestMatrix.xlsx spread sheet for all supported com
 //XXX: running examples; env variables descriptions
 
 ## Web Server Examples ##
-On a separate page: //XXX: link
+Explained on a separate page: [Web Server For The Web Browser](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Web-Server-For-The-Web-Browser)
