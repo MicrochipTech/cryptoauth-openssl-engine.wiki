@@ -1,13 +1,21 @@
 # Welcome to the cryptoauth-openssl-engine wiki!
 
 ## Overview
-This project is built for OpenSSL stable version 1.0.2 and integrates the Atmel ATECC508A (http://www.atmel.com/devices/ATECC508A.aspx) hardware to provide secure key storage and ECC cryptographic calculations for the ECC P256 curve.  The implementation is integrated into the ENGINE API’s of OpenSSL using the ATECC508A to perform the cryptographic operations.  
+This project is built on the base of the OpenSSL stable version 1.0.2 integrating the Atmel ATECC508A (http://www.atmel.com/devices/ATECC508A.aspx) hardware to provide secure key storage and ECC cryptographic calculations for the ECC NIST P-256 curve.  The implementation is using the ENGINE API’s of OpenSSL to perform the ATECC508A cryptographic operations.  
 
-This project integrates the key creation and import capabilities of the ATECC508 into OpenSSL key creation and certificate creation process. 
+This project integrates the key creation and import capabilities of the ATECC508A into OpenSSL key creation and certificate creation process. 
 
-Also, the secure key storage for RSA keys is implemented using the encrypted read/write feature of the ECC508. 
+Also, the secure key storage for RSA keys is implemented using the encrypted read/write feature of the ATECC508A. 
 
 ## Objectives 
-Customers should be able to begin with an un-programmed ATECC508A, download this project, build it, and establish a TLS1.2 connection without writing any code.
+Customers may buy un-programmed ATECC508A devices, download this project, build it, and establish a TLS1.2 connection without writing any code.
 
-Customers that buy personalized devices should be able to use these devices without writing any code
+Customers that buy personalized devices should be able to use these devices without writing any code.
+
+## Buying Hardware
+In order to buy a device, contact Atmel online store (http://www.atmel.com/buy/default.aspx), Atmel representative or distributor.
+
+## Learning the Project
+* Read all WiKi pages.
+* Get and build sources as described [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Compile-OpenSSL-and-ateccx08-Engine-on-Linux).
+* Read Doxygen Documentation: docs/doxygen/html/index.html.
