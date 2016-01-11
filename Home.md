@@ -1,4 +1,4 @@
-# Welcome to the cryptoauth-openssl-engine wiki!
+# Welcome to the cryptoauth-openssl-engine WiKi!
 
 ## Overview
 This project is built on the base of the OpenSSL stable version 1.0.2 integrating the Atmel ATECC508A (http://www.atmel.com/devices/ATECC508A.aspx) hardware to provide secure key storage and ECC cryptographic calculations for the ECC NIST P-256 curve.  The implementation is using the ENGINE API’s of OpenSSL to perform the ATECC508A cryptographic operations.  
