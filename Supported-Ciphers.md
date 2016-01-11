@@ -1,3 +1,23 @@
+In principle all ECDH(E), ECDH(E)-ECDSA and ECDH(E)-RSA cipher suites are supported with the OpenSSL Engine for ATECC508A implementation.  The cipher suites that have been verified are:
+
+[RFC5289](http://tools.ietf.org/html/rfc5289)
+TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
+TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA256
+TLS_ECDH_ECDSA_WITH_AES_128_GCM_SHA256
+
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+
+[RFC7251](http://tools.ietf.org/html/rfc7251)
+TLS_ECDHE_ECDSA_WITH_AES_128_CCM
+
+[RFC4492](http://tools.ietf.org/html/rfc4492)
+TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA
+
+Modify this??
 Just the following ciphers are supported due to the ATECC508A hardware limitations:
 
     ECDH-ECDSA-AES128-SHA
