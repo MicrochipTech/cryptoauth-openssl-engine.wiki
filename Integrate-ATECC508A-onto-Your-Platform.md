@@ -1,5 +1,5 @@
 ##Preparation
-Download and build the OpenSSL Engine for ATECC508 [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Compile-OpenSSL-Engine-for-ATECC508-on-Linux)
+Download and build the OpenSSL Engine for ATECC508A [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Compile-OpenSSL-Engine-for-ATECC508A-on-Linux)
 
 ##Select Communication Protocol
 - I2C for platform
@@ -22,5 +22,5 @@ udev setting for CDC linux HAL
 The provisioning process for
 
 ##Run Tests and Examples
-Run the OpenSSL tests and examples found [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Compile-OpenSSL-Engine-for-ATECC508-on-Linux)
+Run the OpenSSL tests and examples found [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Compile-OpenSSL-Engine-for-ATECC508A-on-Linux)
 
