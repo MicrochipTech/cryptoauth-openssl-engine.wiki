@@ -7,7 +7,7 @@ When integrating the OpenSSL Engine for ATECC508A, you will follow these steps:
 1. Run Tests
 
 ##Preparation
-Download and build the OpenSSL Engine for ATECC508A [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Compile-OpenSSL-Engine-for-ATECC508A-on-Linux)
+Download and build the OpenSSL Engine for ATECC508A [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Linux:-Compile-OpenSSL-Engine-for-ATECC508A)
 
 ##Select Communication Protocol
 - I2C for platform
