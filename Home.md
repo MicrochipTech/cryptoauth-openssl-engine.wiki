@@ -17,5 +17,5 @@ In order to buy a device, contact Atmel online store (http://www.atmel.com/buy/d
 
 ## Learning the Project
 * Read all WiKi pages.
-* Get and build sources as described [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Compile-OpenSSL-and-ateccx08-Engine-on-Linux).
+* Get and build sources as described [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Linux:-Compile-OpenSSL-Engine-for-ATECC508A).
 * Read Doxygen Documentation: docs/doxygen/html/index.html.
