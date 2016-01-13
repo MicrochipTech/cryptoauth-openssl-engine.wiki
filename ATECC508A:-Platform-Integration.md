@@ -1,5 +1,6 @@
 ##Overview
-When integrating the OpenSSL Engine for ATECC508A, you will follow these steps
+When integrating the OpenSSL Engine for ATECC508A, you will follow these steps:
+
 1. Download the Code
 1. Setup the ATECC508A driver (CryptoAuthLib)
 
