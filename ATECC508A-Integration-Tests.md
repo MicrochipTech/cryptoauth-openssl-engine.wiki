@@ -9,6 +9,7 @@ Instructions can be found [here](https://github.com/AtmelCSO/cryptoauth-openssl-
 In the /engine_atecc sub-directory, you should find the ecc-test-main executable. 
 
 Execute this project using the following:
+
       cd engine_atecc
       ./ecc-test-main
 
