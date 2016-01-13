@@ -1,8 +1,10 @@
 ##Overview
 When integrating the OpenSSL Engine for ATECC508A, you will follow these steps:
 
-1. Download the Code
-1. Setup the ATECC508A driver (CryptoAuthLib)
+1. Download the OpenSSL Engine for ATECC508A code
+1. Setup the ATECC508A driver communication (CryptoAuthLib HAL)
+1. Modify platform.c for your platform and certificates
+1. Run Tests
 
 ##Preparation
 Download and build the OpenSSL Engine for ATECC508A [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Compile-OpenSSL-Engine-for-ATECC508A-on-Linux)
@@ -38,7 +40,11 @@ During provisioning, the certificate information (public keys, signatures, etc) 
 
 ##Modify platform.c
 The only file that you should need to modify when b
-You can find the platform.c files in the cryptoauth-openssl-engine/engine_atecc/engine_meth/
+Location of platform.c file:
+
+    $/cryptoauth-openssl-engine/engine_atecc/engine_meth/
+
+
 
 ##Run Tests and Examples
 Run the OpenSSL tests and examples found [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Compile-OpenSSL-Engine-for-ATECC508A-on-Linux)
