@@ -31,7 +31,7 @@ The udev rule is:
 ##Test the Communication
 Once the communication has been setup, you will test it using the platform integration tests.
 
-[ATECC508A Integration Tests](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/ATECC508A-Integration-Tests)
+[ATECC508A Integration Tests](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Tests:-ATECC508A-Platform-Integration)
 
 ##Provision the ATECC508A
 The provisioning process found [here](http://www.atmel.com/tools/at88ckeccroot-signer.aspx) will produce source files that contain certificate templates.  These templates will be compiled into your project as described in the next section. 
@@ -47,6 +47,6 @@ Location of platform.c file:
 
 
 ##Run Tests and Examples
-- Run the [Platform Integration Tests]() 
-- Run the [OpenSSL Tests and Examples](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Compile-OpenSSL-Engine-for-ATECC508A-on-Linux)
+- Run the [Platform Integration Tests](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Tests:-ATECC508A-Platform-Integration) 
+- Run the [OpenSSL Tests and Examples](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Linux:-Compile-OpenSSL-Engine-for-ATECC508A)
 
