@@ -47,5 +47,6 @@ Location of platform.c file:
 
 
 ##Run Tests and Examples
-Run the OpenSSL tests and examples found [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Compile-OpenSSL-Engine-for-ATECC508A-on-Linux)
+- Run the [Platform Integration Tests]() 
+- Run the [OpenSSL Tests and Examples](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Compile-OpenSSL-Engine-for-ATECC508A-on-Linux)
 
