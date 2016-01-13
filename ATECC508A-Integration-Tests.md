@@ -9,10 +9,12 @@ Instructions can be found [here](https://github.com/AtmelCSO/cryptoauth-openssl-
 In the /engine_atecc sub-directory, you should find the ecc-test-main executable. 
 
 Execute this project using the following:
-    cd engine_atecc
-    ./ecc-test-main
+      cd engine_atecc
+      ./ecc-test-main
 
 ##Expected Output
+The certificate based tests will fail unless you have provisioned the ATECC508A to use certificates.  Instructions for certificate provisioning can be found [here](http://www.atmel.com/tools/at88ckeccroot-signer.aspx)
+
     atcatls_tests.c
     :147:test_atcatls_get_sn
     :PASS
