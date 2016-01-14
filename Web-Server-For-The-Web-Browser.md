@@ -1,9 +1,11 @@
 # Generate Server Certificate #
 In this project we use 3 different Certificate Authorities (CA): Homut (ECDSA), Homut RSA, and Atmel CA (ECDSA). Generate a certificate that you are planning to use (it is OK to generate all three in once). Use the machine IP address or its hostname for the COMMON_NAME. You also can use "localhost" or "127.0.0.1" for the common name if the browser is running on the same machine.
 
-* COMMON_NAME="127.0.0.1" NEW_KEY=1 ./run_rsa_ca.sh
-* COMMON_NAME="127.0.0.1" NEW_KEY=1 ./run_cert_serv.sh
+* COMMON_NAME="127.0.0.1" NEW_KEY=1 USE_WWW=1 ./run_rsa_ca.sh
+* COMMON_NAME="127.0.0.1" NEW_KEY=1 USE_WWW=1 ./run_cert_serv.sh
 * NEW_KEY=1 ./run_extract_certs.sh
+
+Note that USE_WWW=1 instructs the scripts to generate user-type certificates (CA:false). Browsers will complain otherwise.
 
 # Browser Setup #
 To test the web server, the browser should know the root certificate of used CA (Homut, Homut RSA, and Atmel CA). Please follow the following steps:
