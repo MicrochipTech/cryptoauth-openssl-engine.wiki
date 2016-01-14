@@ -22,6 +22,8 @@ The user can use it as is:
     NEW_KEY=1 ./run_cert_client.sh
     NEW_KEY=1 ./run_rsa_ca.sh
 
+Note that also USE_WWW=1 may be used for the certificate generation. It will create user-type server certificates (CA:false) that should be used with web servers. However to test ECDH ciphers this variable must be undefined or set to 0 (ECDHE ciphers can be tested with any certificate).
+
 ### The User Keys and Certificates ###
 The user can generate his/her own CA:
 
