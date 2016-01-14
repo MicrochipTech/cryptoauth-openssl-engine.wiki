@@ -1,4 +1,4 @@
-Many ECDH(E)-ECDSA and ECDH(E)-RSA cipher suites are supported with the OpenSSL Engine for ATECC508A implementation.  The OpenSSL cipher suites that have been verified are:
+Many ECDH(E)-ECDSA and ECDHE-RSA cipher suites are supported with the OpenSSL Engine for ATECC508A implementation.  The OpenSSL cipher suites that have been verified are:
 
     ECDH-ECDSA-AES128-SHA
     ECDH-ECDSA-AES128-SHA256
