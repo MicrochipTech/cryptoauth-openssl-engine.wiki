@@ -17,4 +17,3 @@ To run self tests:
 # Options #
 Edit the Makefile variables at the top of the my_cryptoauth/Makefile file
 
-//XXX: Need to list variables and explain them
