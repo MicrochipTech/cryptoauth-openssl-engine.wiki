@@ -39,7 +39,13 @@ The provisioning process found [here](http://www.atmel.com/tools/at88ckeccroot-s
 During provisioning, the certificate information (public keys, signatures, etc) are written to the ATECC508.  This certificate information is combined with the certificate template to produce valid certificates for each device.
 
 ##Modify platform.c
-The only file that you should need to modify when b
+The only file that you should need to modify when integrating the Engine into your platform.<br>
+The following information will be provided:<br>
+1. Hardware Abstraction Layer for [CryptoAuthLib](http://www.atmel.com/tools/cryptoauthlib.aspx)
+1. Certificate information from [ATECC508A Provisioning](http://www.atmel.com/tools/at88ckeccroot-signer.aspx)
+1. Platform encryption key used for encrypted bus communication
+    1. Set the staticKey variable to a random encryption key
+
 Location of platform.c file:
 
     $/cryptoauth-openssl-engine/engine_atecc/engine_meth/
