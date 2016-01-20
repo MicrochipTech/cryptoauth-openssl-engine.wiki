@@ -45,7 +45,7 @@ The following information is platform dependent:<br>
 1. Hardware Abstraction Layer for [CryptoAuthLib](http://www.atmel.com/tools/cryptoauthlib.aspx)
 1. Certificate information from [ATECC508A Provisioning](http://www.atmel.com/tools/at88ckeccroot-signer.aspx)
 1. Platform encryption key used for encrypted bus communication
-    1. Set the 'staticKey' variable to a random encryption key
+    1. Set the 'staticKey' variable to a unique random encryption key for each platform
 
 Location of platform.c file:
 
