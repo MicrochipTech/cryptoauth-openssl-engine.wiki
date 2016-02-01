@@ -14,6 +14,5 @@ To rebuild:
 To run self tests:
 * make test
 
-# Options #
-Edit the Makefile variables at the top of the my_cryptoauth/Makefile file
-
+# Platform Integration#
+See the [Platform Integration](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/ATECC508A:-Platform-Integration) page for details on how to customize this for your application.
