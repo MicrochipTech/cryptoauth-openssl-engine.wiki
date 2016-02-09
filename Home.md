@@ -12,6 +12,11 @@ Customers may buy un-programmed ATECC508A devices, download this project, build 
 
 Customers that buy personalized devices should be able to use these devices without writing any code.
 
+###Supported Cipher Suites
+Many ECDH(E)-ECDSA and ECDHE-RSA cipher suites are supported with the OpenSSL Engine for ATECC508A implementation.  
+
+Details for cipher suites can be found [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Supported-Ciphers)
+
 ## Buying Hardware
 In order to buy a device, contact Atmel online store (http://www.atmel.com/buy/default.aspx), Atmel representative or distributor.
 
