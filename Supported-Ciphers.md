@@ -31,4 +31,4 @@ for reference see the following cipher suite RFCs.
     TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
     TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA
 
-
+Note: Secure key storage and Secure Execution Environment for all Elliptic Curve Cryptography (ECC) operations.  The private ECC keys are never exposed.
