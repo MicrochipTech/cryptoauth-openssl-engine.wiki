@@ -1,4 +1,5 @@
-Many ECDH(E)-ECDSA and ECDHE-RSA cipher suites are supported with the OpenSSL Engine for ATECC508A implementation.  The OpenSSL cipher suites that have been verified are:
+Most ECDH(E)-ECDSA and ECDHE-RSA cipher suites are supported with the OpenSSL Engine for ATECC508A implementation.  Both secure key storage and Secure Execution Environment (SEE) are used for all Elliptic Curve Cryptography (ECC) operations.  The private ECC keys are never exposed.<br>
+  The OpenSSL cipher suites that have been verified are:
 
     ECDH-ECDSA-AES128-SHA
     ECDH-ECDSA-AES128-SHA256
@@ -30,5 +31,3 @@ for reference see the following cipher suite RFCs.
     TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA
     TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
     TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA
-
-Note: Secure key storage and Secure Execution Environment for all Elliptic Curve Cryptography (ECC) operations.  The private ECC keys are never exposed.
