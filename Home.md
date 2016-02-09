@@ -25,5 +25,5 @@ In order to buy a device, contact Atmel online store (http://www.atmel.com/buy/d
 * Get and build sources as described [here](https://github.com/AtmelCSO/cryptoauth-openssl-engine/wiki/Linux:-Compile-OpenSSL-Engine-for-ATECC508A).
 * Read Doxygen Documentation: docs/doxygen/html/index.html.
 
-Download Zip File
+## Download Zip File
 [Download](https://github.com/AtmelCSO/cryptoauth-openssl-engine/archive/master.zip)
